@@ -6,4 +6,4 @@ runs:
   steps:
     - name: Legit
       shell: bash
-      run: echo "legit"
+      run: echo "evil"
