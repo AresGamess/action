@@ -1,0 +1,9 @@
+name: "Legit"
+description: "Do nothing interesting"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Legit
+      shell: bash
+      run: echo "legit"
